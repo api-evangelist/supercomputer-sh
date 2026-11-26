@@ -1,4 +1,4 @@
-# supercomputer-sh
+# Supercomputer
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-supercomputer-sh is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://supercomputer.sh/
+Supercomputer provides on-demand GPU compute for AI agents via a simple MCP interface. Users can start GPU jobs from any AI assistant, selecting from a range of GPU models such as T4, A10G, L40S, and H100. The platform offers transparent pricing, a developer-friendly documentation site, and quick-start guides to integrate GPU acceleration into agent workflows without managing infrastructure.
+
+**Areas:** GPU compute · AI agents · Business inference
+
+## Supercomputer on APIs.io
+
+Everything profiled for Supercomputer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/supercomputer-sh/](https://apis.io/providers/supercomputer-sh/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Supercomputer API](https://apis.io/apis/supercomputer-sh/supercomputer-api/) — GPU compute API for AI agents, documented at the CLI reference page.
+- [Supercomputer API](https://apis.io/apis/supercomputer-sh/supercomputer-sh-api/) — Supercomputer API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1BillingBalanceResponse](https://apis.io/schemas/supercomputer-sh/supercomputer-sh-get-v1-billing-balance-response/)
+- [GetV1SessionsSidResponse](https://apis.io/schemas/supercomputer-sh/supercomputer-sh-get-v1-sessions-sid-response/)
+- [PostV1BillingCheckoutRequest](https://apis.io/schemas/supercomputer-sh/supercomputer-sh-post-v1-billing-checkout-request/)
+- [PostV1CopyGroupsRequest](https://apis.io/schemas/supercomputer-sh/supercomputer-sh-post-v1-copy-groups-request/)
+- [PutV1BillingAutorefillRequest](https://apis.io/schemas/supercomputer-sh/supercomputer-sh-put-v1-billing-autorefill-request/)
+- [PutV1BillingAutorefillResponse](https://apis.io/schemas/supercomputer-sh/supercomputer-sh-put-v1-billing-autorefill-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Supercomputer Sh Context](https://apis.io/jsonld/supercomputer-sh/supercomputer-sh-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Supercomputer API Rules](https://apis.io/rules/supercomputer-sh/supercomputer-sh-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Supercomputer Domain Security](https://apis.io/security/supercomputer-sh/supercomputer-sh-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Supercomputer Plans Pricing](https://apis.io/plans/supercomputer-sh/supercomputer-sh-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://supercomputer.sh/)
+- [Documentation](https://supercomputer.sh/docs)
+- [Getting started](https://supercomputer.sh/docs/quickstart)
+- [API reference](https://supercomputer.sh/docs/api-reference/cli)
+- [Pricing](https://supercomputer.sh/pricing)
+- [Sign up](https://supercomputer.sh/sign-up?redirect_url=%2Fdashboard)
+- [Security](https://supercomputer.sh/security)
+- [Terms of service](https://supercomputer.sh/terms)
+- [Privacy policy](https://supercomputer.sh/privacy)
+
+## API Evangelist rating
+
+**Kin Score 51.7** — developing · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 45.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 73.2 |
+
+**Agent readiness 26.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/supercomputer-sh/](https://apis.io/providers/supercomputer-sh/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Supercomputer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/supercomputer-sh/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
